@@ -1,0 +1,17 @@
+# Folder uploads (jangan simpan foto/video user di Github)
+/uploads/
+/cache/
+
+# File konfigurasi rahasia
+/config/google.php
+/config/database.php
+
+# Folder library Composer (ukuran sangat besar)
+/vendor/
+
+# File OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
