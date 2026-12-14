@@ -1,6 +1,6 @@
 <?php
 // config/app.php
-define('APP_NAME', 'PKKMB Himatro UNG');
+define('APP_NAME', 'PKKMB Himatro');
 define('APP_ORG', 'Teknik Elektro & Komputer');
 
 $isHttps = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')

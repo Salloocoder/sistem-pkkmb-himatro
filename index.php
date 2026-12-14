@@ -54,7 +54,7 @@ require __DIR__ . '/includes/header.php';
                 <h1 class="home-hero-title">
                     <span class="home-hero-welcome">Selamat Datang di</span>
                     <span class="home-hero-brand">PKKMB HIMATRO</span>
-                    <span class="home-hero-org">Fakultas Teknik, UNG</span>
+                    <span class="home-hero-org">Fakultas Teknik</span>
                 </h1>
                 <p class="lead home-hero-description">
                 Pusat informasi, registrasi peserta, dan manajemen kehadiran berbasis web untuk mahasiswa baru Jurusan Teknik Elektro dan Komputer.

@@ -32,7 +32,7 @@
             <div class="col-lg-3 col-md-6">
                 <h5>Tautan Penting</h5>
                 <ul>
-                    <li><a href="https://www.ung.ac.id/" target="_blank">Universitas Negeri Gorontalo (UNG)</a></li>
+                    <li><a href="https://www.ung.ac.id/" target="_blank">Universitas Negeri Gorontalo</a></li>
                     <li><a href="https://ft.ung.ac.id/" target="_blank">Fakultas Teknik (FT)</a></li>
                     <li><a href="https://elektro.ft.ung.ac.id/mahasiswa" target="_blank">Jurusan Teknik Elektro dan Komputer (JTEK)</a></li>
                 </ul>
@@ -52,7 +52,7 @@
 
         <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
             <div>
-                &copy; <?= date('Y') ?> Himpunan Mahasiswa Jurusan Teknik Elektro dan Komputer — Fakultas Teknik UNG
+                &copy; <?= date('Y') ?> Himpunan Mahasiswa Jurusan Teknik Elektro dan Komputer — Fakultas Teknik
             </div>
             <div>
                 Sistem Informasi HIMATRO

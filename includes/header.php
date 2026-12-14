@@ -90,7 +90,7 @@ $sidebarCollapsed = $navUser && ($_COOKIE['pkkmb_sidebar_collapsed'] ?? '') === 
                 <img src="<?= e(url('assets/img/logo-himatro.png')) ?>" alt="Logo" class="brand-logo" width="40" height="40">
                 <?php if ($currentFile === 'index.php'): ?>
                 <span>
-                    <span class="brand-title text-white d-block mb-0">HIMATRO FAKULTAS TEKNIK - UNG</span>
+                    <span class="brand-title text-white d-block mb-0">HIMATRO FAKULTAS TEKNIK</span>
                     <span class="brand-sub d-block">Himpunan Mahasiswa Jurusan Teknik Elektro dan Komputer</span>
                 </span>
                 <?php else: ?>
