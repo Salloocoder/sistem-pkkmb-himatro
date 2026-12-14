@@ -28,4 +28,8 @@ RUN mkdir -p /var/www/html/uploads/absensi /var/www/html/uploads/artikel \
     && chown -R www-data:www-data /var/www/html/uploads /var/www/html/cache \
     && chmod -R 775 /var/www/html/uploads /var/www/html/cache
 
-CMD sed -i "s/80/${PORT:-8080}/g" /etc/apache2/sites-available/000-default.conf /etc/apache2/ports.conf && apache2-foreground
+COPY start.sh /usr/local/bin/start.sh
+RUN chmod +x /usr/local/bin/start.sh
+
+EXPOSE 8080
+CMD ["/usr/local/bin/start.sh"]
