@@ -1,22 +1,11 @@
 <?php
-// config/app.php — pengaturan umum aplikasi
+// config/app.php
+define('APP_NAME', 'PKKMB Himatro UNG');
+define('APP_ORG', 'Teknik Elektro & Komputer');
 
-// Awalan alamat situs.
-// Otomatis mendukung virtual host maupun akses melalui http://localhost/pkkmb.
-$documentRoot = isset($_SERVER['DOCUMENT_ROOT'])
-    ? str_replace('\\', '/', rtrim(realpath($_SERVER['DOCUMENT_ROOT']) ?: $_SERVER['DOCUMENT_ROOT'], '/'))
-    : '';
-$projectRoot = str_replace('\\', '/', rtrim(realpath(dirname(__DIR__)) ?: dirname(__DIR__), '/'));
+$isHttps = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+    || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
+$scheme  = $isHttps ? 'https' : 'http';
+$host    = $_SERVER['HTTP_HOST'] ?? 'localhost';
 
-if ($documentRoot !== '' && $projectRoot === $documentRoot) {
-    $baseUrl = '';
-} elseif ($documentRoot !== '' && substr($projectRoot, 0, strlen($documentRoot) + 1) === $documentRoot . '/') {
-    $baseUrl = substr($projectRoot, strlen($documentRoot));
-} else {
-    $baseUrl = '';
-}
-
-define('BASE_URL', $baseUrl);
-
-const APP_NAME = 'PKKMB Jurusan';   // judul besar di navbar
-const APP_ORG  = 'Teknik Elektro & Komputer'; // teks kecil di bawah judul navbar
+define('BASE_URL', rtrim(getenv('APP_URL') ?: ($scheme . '://' . $host), '/'));

@@ -2,10 +2,6 @@
 /uploads/
 /cache/
 
-# File konfigurasi rahasia
-/config/google.php
-/config/database.php
-
 # Folder library Composer (ukuran sangat besar)
 /vendor/
 
